@@ -2,6 +2,10 @@
 
 AI Resume Analyzer is a frontend-focused portfolio project that reviews a PDF resume, extracts its content in the browser, and generates structured feedback with AI. The app is designed to feel practical and recruiter-aware rather than generic, with targeted role analysis, ATS feedback, and a clear improvement roadmap.
 
+## Live Demo
+
+Live project: [https://ai-resume-analyzer-xi-eight.vercel.app/](https://ai-resume-analyzer-xi-eight.vercel.app/)
+
 ## Overview
 
 This project helps users upload a resume and receive:

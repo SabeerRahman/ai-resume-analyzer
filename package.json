@@ -1,7 +1,17 @@
 {
-  "name": "ai_resume_starter_code",
+  "name": "ai-resume-analyzer",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "AI-powered resume analyzer with role match intelligence, recruiter snapshot, and ATS insights.",
+  "keywords": [
+    "react",
+    "vite",
+    "tailwindcss",
+    "resume-analyzer",
+    "ats",
+    "frontend-project",
+    "ai"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",
