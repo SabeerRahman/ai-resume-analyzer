@@ -45,6 +45,10 @@
   @apply px-4 py-2 bg-red-500/20 text-red-300 rounded-xl border border-red-500/30 hover:bg-red-500/30 transition text-lg cursor-pointer;
 }
 
+.btn-ghost {
+  @apply px-4 py-2 bg-white/5 text-slate-100 rounded-xl border border-white/10 hover:bg-white/10 transition text-sm sm:text-base cursor-pointer;
+}
+
 /* Score card styling */
 .score-card {
   @apply bg-gradient-to-br from-cyan-500/30 via-blue-600/20 to-sky-900/40 rounded-2xl p-6 sm:p-8 border border-sky-500/20 shadow-lg hover:shadow-xl transition-all duration-300;
@@ -101,6 +105,114 @@
 /* Keyword tag styling */
 .keyword-tag {
   @apply px-4 py-2 bg-gradient-to-r from-blue-500/20 to-blue-600/10 text-blue-300 rounded-xl border border-blue-500/30 font-medium transition-all duration-300 hover:scale-110 hover:bg-blue-500/30 hover:border-blue-400/50 hover:shadow-lg hover:shadow-blue-500/20 hover:text-blue-200;
+}
+
+.feature-pill {
+  @apply px-3 py-1.5 rounded-full border border-cyan-400/20 bg-cyan-400/10 text-cyan-200 text-xs sm:text-sm tracking-wide;
+}
+
+.feature-grid {
+  @apply grid gap-3 md:grid-cols-3;
+}
+
+.mini-feature-card {
+  @apply rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4 backdrop-blur-sm;
+}
+
+.mini-feature-icon {
+  @apply text-2xl block mb-3;
+}
+
+.mini-feature-title {
+  @apply text-slate-100 font-semibold mb-1;
+}
+
+.mini-feature-copy {
+  @apply text-slate-400 text-sm leading-relaxed;
+}
+
+.field-group {
+  @apply flex flex-col gap-2;
+}
+
+.field-label {
+  @apply text-slate-200 text-sm font-medium;
+}
+
+.input-field {
+  @apply w-full rounded-xl border border-slate-600/60 bg-slate-900/70 px-4 py-3 text-slate-100 outline-none transition placeholder:text-slate-500 focus:border-cyan-400/70 focus:ring-2 focus:ring-cyan-400/20;
+}
+
+.eyebrow-text {
+  @apply text-xs uppercase tracking-[0.25em] text-cyan-300/80 mb-2;
+}
+
+.target-match-card {
+  @apply h-full rounded-3xl border border-cyan-400/20 bg-gradient-to-br from-cyan-500/15 via-slate-900/60 to-blue-500/10 p-5;
+}
+
+.match-score-shell {
+  @apply rounded-2xl border border-white/10 bg-slate-950/50 p-4;
+}
+
+.insight-panel {
+  @apply rounded-2xl border border-slate-600/40 bg-slate-900/40 p-4;
+}
+
+.panel-title {
+  @apply text-white font-semibold mb-3;
+}
+
+.keyword-chip {
+  @apply px-3 py-1.5 rounded-full bg-blue-500/15 border border-blue-400/20 text-blue-200 text-sm;
+}
+
+.focus-chip {
+  @apply px-3 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-400/20 text-cyan-100 text-sm;
+}
+
+.recruiter-hero {
+  @apply rounded-3xl border border-violet-400/20 bg-gradient-to-br from-violet-500/10 via-slate-900/70 to-fuchsia-500/10 p-6;
+}
+
+.signal-badge {
+  @apply inline-flex items-center rounded-full border border-emerald-400/30 bg-emerald-500/15 px-4 py-2 text-sm font-medium text-emerald-200;
+}
+
+.roadmap-card {
+  @apply rounded-3xl border border-slate-600/40 bg-slate-900/40 p-5 transition hover:-translate-y-1 hover:border-cyan-400/30;
+}
+
+.roadmap-step {
+  @apply inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-cyan-400/15 text-cyan-200 font-semibold;
+}
+
+.meta-badge {
+  @apply rounded-full px-3 py-1 text-xs font-medium border;
+}
+
+.meta-impact-high {
+  @apply bg-emerald-500/15 border-emerald-400/20 text-emerald-200;
+}
+
+.meta-impact-medium {
+  @apply bg-yellow-500/15 border-yellow-400/20 text-yellow-100;
+}
+
+.meta-impact-low {
+  @apply bg-slate-500/15 border-slate-400/20 text-slate-200;
+}
+
+.meta-effort-high {
+  @apply bg-rose-500/15 border-rose-400/20 text-rose-200;
+}
+
+.meta-effort-medium {
+  @apply bg-orange-500/15 border-orange-400/20 text-orange-200;
+}
+
+.meta-effort-low {
+  @apply bg-cyan-500/15 border-cyan-400/20 text-cyan-200;
 }
 
 /* List item styling */

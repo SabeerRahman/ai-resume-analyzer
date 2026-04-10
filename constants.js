@@ -36,6 +36,54 @@ If this IS a resume, analyze it thoroughly and provide comprehensive feedback in
     "atsCompatibility": X,
     "quantifiableAchievements": X
   },
+  "targetMatch": {
+    "matchScore": X,
+    "roleSummary": "How well this resume fits the target role",
+    "missingKeywords": [
+      "keyword 1",
+      "keyword 2",
+      "keyword 3"
+    ],
+    "recruiterHooks": [
+      "reason 1",
+      "reason 2",
+      "reason 3"
+    ]
+  },
+  "recruiterSnapshot": {
+    "headline": "One line recruiter-friendly headline",
+    "hireSignal": "Strong shortlist | Competitive | Needs stronger proof",
+    "openingPitch": "2-3 sentence recruiter brief",
+    "watchouts": [
+      "risk 1",
+      "risk 2"
+    ],
+    "portfolioProof": [
+      "proof point 1",
+      "proof point 2",
+      "proof point 3"
+    ]
+  },
+  "upgradeRoadmap": [
+    {
+      "title": "specific improvement title",
+      "impact": "High",
+      "effort": "Low",
+      "description": "What to improve and why it matters"
+    },
+    {
+      "title": "specific improvement title",
+      "impact": "Medium",
+      "effort": "Medium",
+      "description": "What to improve and why it matters"
+    },
+    {
+      "title": "specific improvement title",
+      "impact": "High",
+      "effort": "High",
+      "description": "What to improve and why it matters"
+    }
+  },
   "actionItems": [
     "specific actionable item 1",
     "specific actionable item 2", 
@@ -76,6 +124,30 @@ For atsChecklist, provide specific requirements and improvements to ensure the r
 For actionItems, provide specific, actionable steps the user can take immediately to improve their resume.
 
 For proTips, give professional advice that would help them in their job search and resume optimization.
+
+Use the target context below to make the review role-aware and recruiter-relevant. If any field is blank, fall back to general resume best practices.
+
+Target role: {{TARGET_ROLE}}
+Target company: {{TARGET_COMPANY}}
+Hiring priorities / focus areas: {{ROLE_FOCUS}}
+
+For targetMatch:
+- Give a 1-10 match score for the target role
+- Mention the clearest alignment with the target role
+- Identify missing keywords or signals that would improve relevance
+- Highlight concrete recruiter hooks that could make the candidate stand out
+
+For recruiterSnapshot:
+- Write in a concise, recruiter-friendly tone
+- Make the headline feel portfolio-ready and specific
+- Surface the strongest reasons to shortlist this candidate
+- Mention the top concerns or gaps a hiring manager might notice
+
+For upgradeRoadmap:
+- Return exactly 3 items
+- Prioritize fast, high-leverage improvements first
+- Vary effort levels when appropriate
+- Focus on outcomes that improve recruiter confidence, ATS performance, and role alignment
 
 Document text:
 {{DOCUMENT_TEXT}}`,
